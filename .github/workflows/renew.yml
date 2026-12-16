@@ -32,7 +32,8 @@ jobs:
         env:
           NODE_LINK: ${{ secrets.NODE_LINK }}
         run: |
-          bash <(wget -qO- https://main.ssss.nyc.mn/setup_proxy.sh)
+          # 脚本已固定在本仓库，不再每次从第三方域名下载执行
+          bash scripts/setup_proxy.sh
 
       - name: 🚀 运行续期脚本
         env:

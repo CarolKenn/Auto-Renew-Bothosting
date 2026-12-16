@@ -14,6 +14,12 @@
 |---------------------|----------|---------------------------------------------------|
 | EMAIL              | ✅ 必填  | 登录和通知使用的Email,必须填写                          |
 | PASSWORD           | ✅ 必填  | 登录密码,必填,在控制台右上角头像里去设置                 |
+| NODE_LINK          | ❌ 可选  | 代理节点链接，不填则直连；代理脚本固定在仓库 `scripts/setup_proxy.sh` |
+| TG_BOT_TOKEN       | ❌ 可选  | Telegram Bot Token（用于发送通知）                      |
+| TG_CHAT_ID         | ❌ 可选  | Telegram Chat ID（接收通知的用户或群组 ID）              |
+
+> 代理脚本已固化在仓库内 `scripts/setup_proxy.sh`（vless/vmess/trojan/hysteria2/tuic/anytls/socks5），
+> 工作流只执行这份本地脚本，不再每次从第三方域名下载执行。
 
 
 ━━━━━━━━━━━━━━━━━━━━━━
